@@ -1,18 +1,14 @@
 # Datrixon Platform
 
-## Unified Enterprise Intelligence
+**Unified enterprise intelligence for modern businesses.**
 
-Datrixon 3.0 is a planned commercial-oriented platform connecting ERP intelligence, CRM, logistics, marketing, workforce operations and governed AI decision support.
+Datrixon brings operational data and customer intelligence together to help teams understand business performance, identify exceptions and make informed decisions.
 
-**Status:** Project initiation. Implementation and production readiness have not yet been validated.
+## Explore the existing interactive products
 
-## Start here
+| Product | Demo |
+| --- | --- |
+| Governed ERP Intelligence | [Launch demo](https://jithendra-data.github.io/datrixon/) |
+| Customer and Revenue Intelligence | [Launch demo](https://jithendra-data.github.io/datrixon-ai-crm/) |
 
-[Master Codex build prompt](CODEX_BUILD_PROMPT.md) — research, architecture, implementation, testing and commercialization brief.
-
-## Existing products
-
-- [Datrixon ERP Intelligence](https://github.com/Jithendra-data/datrixon)
-- [Datrixon AI CRM](https://github.com/Jithendra-data/datrixon-ai-crm)
-
-Both existing repositories remain independent and unchanged.
+These demonstrations use synthetic data. The unified platform is under development; the links above demonstrate existing independent products, not a completed integrated deployment.
